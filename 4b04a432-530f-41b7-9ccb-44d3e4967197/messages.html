@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Messages on Kìndè Connect">
+    <title>Messages | Kìndè Connect</title>
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">Kìndè<span>Connect</span></a>
+            <div class="nav-links">
+                <a href="profile.html" class="nav-link">My Profile</a>
+                <a href="matches.html" class="nav-link">My Matches</a>
+                <a href="messages.html" class="nav-link active">Messages</a>
+                <a href="#" class="nav-link">Settings</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Messages Section -->
+    <section class="section" style="background-color: var(--cream);">
+        <div class="container">
+            <div class="flex-between mb-xl">
+                <div>
+                    <h1>Messages</h1>
+                    <p>Have meaningful conversations with your matches</p>
+                </div>
+                <div class="flex gap-md">
+                    <button class="btn btn-outline">Search Messages</button>
+                    <button class="btn btn-secondary">Compose New</button>
+                </div>
+            </div>
+
+            <!-- Messages Container -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+                <div style="display: grid; grid-template-columns: 350px 1fr; min-height: 600px;">
+                    <!-- Conversations List -->
+                    <div style="border-right: 1px solid var(--gray-light); background: white;">
+                        <!-- Search within messages -->
+                        <div style="padding: var(--spacing-md); border-bottom: 1px solid var(--gray-light);">
+                            <input type="text" class="form-input" placeholder="Search conversations..." style="padding: var(--spacing-sm);">
+                        </div>
+
+                        <!-- Conversation Items -->
+                        <div style="overflow-y: auto; max-height: 550px;">
+                            <!-- Active Conversation -->
+                            <div style="padding: var(--spacing-md); border-left: 3px solid var(--forest-green); background: var(--cream); cursor: pointer;">
+                                <div class="flex gap-md">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1; min-width: 0;">
+                                        <div class="flex-between">
+                                            <h4 style="font-size: 0.95rem; margin-bottom: var(--spacing-xs);">Ngozi, 28</h4>
+                                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">2m ago</span>
+                                        </div>
+                                        <p style="font-size: 0.875rem; color: var(--charcoal); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">That sounds wonderful! I'd love to try that restaurant...</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Other Conversations -->
+                            <div style="padding: var(--spacing-md); border-bottom: 1px solid var(--gray-light); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='white'">
+                                <div class="flex gap-md">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Emeka" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1; min-width: 0;">
+                                        <div class="flex-between">
+                                            <h4 style="font-size: 0.95rem; margin-bottom: var(--spacing-xs);">Emeka, 30</h4>
+                                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">1h ago</span>
+                                        </div>
+                                        <p style="font-size: 0.875rem; color: var(--charcoal-light); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">I really enjoyed learning about your work...</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="padding: var(--spacing-md); border-bottom: 1px solid var(--gray-light); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='white'">
+                                <div class="flex gap-md">
+                                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&h=60&fit=crop" alt="Fatima" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1; min-width: 0;">
+                                        <div class="flex-between">
+                                            <h4 style="font-size: 0.95rem; margin-bottom: var(--spacing-xs);">Fatima, 26</h4>
+                                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">Yesterday</span>
+                                        </div>
+                                        <p style="font-size: 0.875rem; color: var(--charcoal-light); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Thanks for sharing that! I completely agree...</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="padding: var(--spacing-md); border-bottom: 1px solid var(--gray-light); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='white'">
+                                <div class="flex gap-md">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop" alt="Tunde" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1; min-width: 0;">
+                                        <div class="flex-between">
+                                            <h4 style="font-size: 0.95rem; margin-bottom: var(--spacing-xs);">Tunde, 33</h4>
+                                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">2 days ago</span>
+                                        </div>
+                                        <p style="font-size: 0.875rem; color: var(--charcoal-light); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Looking forward to our conversation tomorrow!</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="padding: var(--spacing-md); border-bottom: 1px solid var(--gray-light); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='white'">
+                                <div class="flex gap-md">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Chinedu" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1; min-width: 0;">
+                                        <div class="flex-between">
+                                            <h4 style="font-size: 0.95rem; margin-bottom: var(--spacing-xs);">Chinedu, 32</h4>
+                                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">3 days ago</span>
+                                        </div>
+                                        <p style="font-size: 0.875rem; color: var(--charcoal-light); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">The project sounds amazing! Let's discuss more...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Window -->
+                    <div style="display: flex; flex-direction: column;">
+                        <!-- Chat Header -->
+                        <div style="padding: var(--spacing-md) var(--spacing-lg); border-bottom: 1px solid var(--gray-light); background: white;">
+                            <div class="flex gap-md">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover;">
+                                <div style="flex: 1;">
+                                    <div class="flex-between">
+                                        <h4 style="margin: 0;">Ngozi, 28</h4>
+                                        <div class="flex gap-sm">
+                                            <button class="btn btn-outline" style="padding: var(--spacing-xs) var(--spacing-sm); font-size: 0.875rem;">📞 Call</button>
+                                            <button class="btn btn-outline" style="padding: var(--spacing-xs) var(--spacing-sm); font-size: 0.875rem;">📹 Video</button>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; gap: var(--spacing-sm); margin-top: var(--spacing-xs);">
+                                        <span class="verification-badge" style="font-size: 0.75rem;">Online</span>
+                                        <span style="font-size: 0.75rem; color: var(--charcoal-light);">92% Match • Lagos, Nigeria</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chat Messages -->
+                        <div style="flex: 1; padding: var(--spacing-lg); overflow-y: auto; background: var(--cream);">
+                            <!-- Date Divider -->
+                            <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+                                <span style="background: var(--gray-light); padding: var(--spacing-xs) var(--spacing-md); border-radius: var(--radius-sm); font-size: 0.75rem; color: var(--charcoal-light);">Today</span>
+                            </div>
+
+                            <!-- Received Message -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover;">
+                                <div style="flex: 1;">
+                                    <div class="card" style="padding: var(--spacing-md); margin-bottom: var(--spacing-xs); background: white;">
+                                        <p style="margin: 0; font-size: 0.95rem;">Good morning! How did your presentation go yesterday?</p>
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: var(--charcoal-light);">10:30 AM</span>
+                                </div>
+                            </div>
+
+                            <!-- Sent Message -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); justify-content: flex-end;">
+                                <div style="flex: 1; text-align: right;">
+                                    <div style="background: var(--forest-green); color: white; padding: var(--spacing-md); border-radius: var(--radius-md); margin-bottom: var(--spacing-xs); display: inline-block; text-align: left;">
+                                        <p style="margin: 0; font-size: 0.95rem;">It went really well! The team loved the proposal. Thanks for asking!</p>
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: var(--charcoal-light);">10:45 AM ✓✓</span>
+                                </div>
+                            </div>
+
+                            <!-- Received Message -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover;">
+                                <div style="flex: 1;">
+                                    <div class="card" style="padding: var(--spacing-md); margin-bottom: var(--spacing-xs); background: white;">
+                                        <p style="margin: 0; font-size: 0.95rem;">That's wonderful news! You've been working so hard on it. We should celebrate! 🎉</p>
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: var(--charcoal-light);">10:47 AM</span>
+                                </div>
+                            </div>
+
+                            <!-- Sent Message -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); justify-content: flex-end;">
+                                <div style="flex: 1; text-align: right;">
+                                    <div style="background: var(--forest-green); color: white; padding: var(--spacing-md); border-radius: var(--radius-md); margin-bottom: var(--spacing-xs); display: inline-block; text-align: left;">
+                                        <p style="margin: 0; font-size: 0.95rem;">I'd love that! I know this great Nigerian restaurant in Victoria Island. Have you been to "Suya Spot"?</p>
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: var(--charcoal-light);">10:50 AM ✓✓</span>
+                                </div>
+                            </div>
+
+                            <!-- Received Message -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover;">
+                                <div style="flex: 1;">
+                                    <div class="card" style="padding: var(--spacing-md); margin-bottom: var(--spacing-xs); background: white;">
+                                        <p style="margin: 0; font-size: 0.95rem;">That sounds wonderful! I'd love to try that restaurant. I've heard their suya is amazing! What time works for you?</p>
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: var(--charcoal-light);">10:52 AM</span>
+                                </div>
+                            </div>
+
+                            <!-- Typing Indicator -->
+                            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover;">
+                                <div style="flex: 1;">
+                                    <div class="card" style="padding: var(--spacing-md); background: white; display: inline-block;">
+                                        <div style="display: flex; gap: 4px;">
+                                            <div style="width: 8px; height: 8px; background: var(--charcoal-light); border-radius: 50%; animation: bounce 1.4s infinite ease-in-out both;"></div>
+                                            <div style="width: 8px; height: 8px; background: var(--charcoal-light); border-radius: 50%; animation: bounce 1.4s infinite ease-in-out both 0.2s;"></div>
+                                            <div style="width: 8px; height: 8px; background: var(--charcoal-light); border-radius: 50%; animation: bounce 1.4s infinite ease-in-out both 0.4s;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div style="padding: var(--spacing-lg); background: white; border-top: 1px solid var(--gray-light);">
+                            <div class="flex gap-md">
+                                <button class="btn btn-outline" style="padding: var(--spacing-sm);" title="Attach file">📎</button>
+                                <button class="btn btn-outline" style="padding: var(--spacing-sm);" title="Send photo">📷</button>
+                                <input type="text" class="form-input" placeholder="Type your message..." style="flex: 1;">
+                                <button class="btn btn-primary">Send</button>
+                            </div>
+                            <div style="margin-top: var(--spacing-sm); display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                                <button class="btn btn-outline" style="padding: var(--spacing-xs) var(--spacing-sm); font-size: 0.8rem;">Conversation Starters</button>
+                                <button class="btn btn-outline" style="padding: var(--spacing-xs) var(--spacing-sm); font-size: 0.8rem;">Ask About Values</button>
+                                <button class="btn btn-outline" style="padding: var(--spacing-xs) var(--spacing-sm); font-size: 0.8rem;">Share Story</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversation Tips -->
+            <div class="mt-xl">
+                <div class="card card-premium">
+                    <div class="flex gap-md">
+                        <div style="font-size: 2rem;">💡</div>
+                        <div>
+                            <h3 class="mb-sm">Meaningful Conversation Tips</h3>
+                            <p style="margin: 0; font-size: 0.95rem;">Ask open-ended questions about values, goals, and experiences. Share your own stories to build authentic connections. Quality conversations lead to quality relationships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="padding: var(--spacing-xl) 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kìndè Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+    </style>
+
+    <script>
+        // Send message functionality
+        document.querySelector('.btn-primary').addEventListener('click', function() {
+            const input = document.querySelector('input[type="text"]');
+            const message = input.value.trim();
+            
+            if (message) {
+                const chatContainer = document.querySelector('[style*="overflow-y: auto; background: var(--cream);"]');
+                const typingIndicator = chatContainer.querySelector('[style*="animation: bounce"]');
+                
+                // Create new message element
+                const messageDiv = document.createElement('div');
+                messageDiv.style.cssText = 'display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); justify-content: flex-end;';
+                messageDiv.innerHTML = `
+                    <div style="flex: 1; text-align: right;">
+                        <div style="background: var(--forest-green); color: white; padding: var(--spacing-md); border-radius: var(--radius-md); margin-bottom: var(--spacing-xs); display: inline-block; text-align: left;">
+                            <p style="margin: 0; font-size: 0.95rem;">${message}</p>
+                        </div>
+                        <span style="font-size: 0.75rem; color: var(--charcoal-light);">Just now ✓</span>
+                    </div>
+                `;
+                
+                // Insert before typing indicator
+                chatContainer.insertBefore(messageDiv, typingIndicator);
+                
+                // Clear input
+                input.value = '';
+                
+                // Scroll to bottom
+                chatContainer.scrollTop = chatContainer.scrollHeight;
+                
+                // Simulate response after 2 seconds
+                setTimeout(() => {
+                    const responses = [
+                        "That's interesting! Tell me more about that.",
+                        "I completely understand where you're coming from.",
+                        "That's a great perspective! I hadn't thought of it that way.",
+                        "I really appreciate you sharing that with me."
+                    ];
+                    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                    
+                    const responseDiv = document.createElement('div');
+                    responseDiv.style.cssText = 'display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);';
+                    responseDiv.innerHTML = `
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ngozi" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover;">
+                        <div style="flex: 1;">
+                            <div class="card" style="padding: var(--spacing-md); margin-bottom: var(--spacing-xs); background: white;">
+                                <p style="margin: 0; font-size: 0.95rem;">${randomResponse}</p>
+                            </div>
+                            <span style="font-size: 0.75rem; color: var(--charcoal-light);">Just now</span>
+                        </div>
+                    `;
+                    
+                    chatContainer.insertBefore(responseDiv, typingIndicator);
+                    chatContainer.scrollTop = chatContainer.scrollHeight;
+                }, 2000);
+            }
+        });
+
+        // Allow sending with Enter key
+        document.querySelector('input[type="text"]').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.querySelector('.btn-primary').click();
+            }
+        });
+
+        // Conversation click handlers
+        document.querySelectorAll('[style*="border-bottom: 1px solid var(--gray-light);"][style*="cursor: pointer"]').forEach(item => {
+            item.addEventListener('click', function() {
+                // Remove active state from all
+                document.querySelectorAll('[style*="border-left: 3px solid var(--forest-green);"]').forEach(el => {
+                    el.style.borderLeft = 'none';
+                    el.style.background = 'white';
+                });
+                
+                // Add active state to clicked item
+                this.style.borderLeft = '3px solid var(--forest-green)';
+                this.style.background = 'var(--cream)';
+            });
+        });
+    </script>
+</body>
+</html>

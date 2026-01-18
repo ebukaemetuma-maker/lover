@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create your profile on Kìndè Connect - Nigeria's premium dating platform">
+    <title>Create Profile | Kìndè Connect</title>
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">Kìndè<span>Connect</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="matches.html" class="nav-link">My Matches</a>
+                <a href="#" class="nav-link">Help</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Creation Section -->
+    <section class="section" style="background-color: var(--cream);">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h1>Create Your Profile</h1>
+                <p style="margin: 0 auto;">Tell us your story and help us find your perfect match</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <!-- Progress Indicator -->
+                <div style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem;">
+                    <div class="progress-step" style="width: 40px; height: 40px; background: var(--forest-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600;">1</div>
+                    <div class="progress-step" style="width: 40px; height: 40px; background: var(--gray-light); color: var(--charcoal-light); border-radius: 50%; display: flex; align-items: center; justify-content: center;">2</div>
+                    <div class="progress-step" style="width: 40px; height: 40px; background: var(--gray-light); color: var(--charcoal-light); border-radius: 50%; display: flex; align-items: center; justify-content: center;">3</div>
+                    <div class="progress-step" style="width: 40px; height: 40px; background: var(--gray-light); color: var(--charcoal-light); border-radius: 50%; display: flex; align-items: center; justify-content: center;">4</div>
+                </div>
+
+                <!-- Basic Information Form -->
+                <div class="card">
+                    <h2 class="mb-lg">Basic Information</h2>
+                    <form id="profileForm">
+                        <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                            <div class="form-group">
+                                <label class="form-label">First Name *</label>
+                                <input type="text" class="form-input" placeholder="Enter your first name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Last Name *</label>
+                                <input type="text" class="form-input" placeholder="Enter your last name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" class="form-input" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                            <div class="form-group">
+                                <label class="form-label">Date of Birth *</label>
+                                <input type="date" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Gender *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select your gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                            <div class="form-group">
+                                <label class="form-label">City *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select your city</option>
+                                    <option value="lagos">Lagos</option>
+                                    <option value="abuja">Abuja</option>
+                                    <option value="port-harcourt">Port Harcourt</option>
+                                    <option value="ibadan">Ibadan</option>
+                                    <option value="kano">Kano</option>
+                                    <option value="benin">Benin City</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-input" placeholder="+234 XXX XXX XXXX" required>
+                            </div>
+                        </div>
+
+                        <div class="pattern-divider" style="margin: 2rem 0;"></div>
+
+                        <h2 class="mb-lg">Cultural Background</h2>
+
+                        <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                            <div class="form-group">
+                                <label class="form-label">Ethnicity *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select your ethnicity</option>
+                                    <option value="yoruba">Yoruba</option>
+                                    <option value="igbo">Igbo</option>
+                                    <option value="hausa">Hausa</option>
+                                    <option value="fulani">Fulani</option>
+                                    <option value="ijaw">Ijaw</option>
+                                    <option value="edo">Edo</option>
+                                    <option value="tiv">Tiv</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Religion *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select your religion</option>
+                                    <option value="christianity">Christianity</option>
+                                    <option value="islam">Islam</option>
+                                    <option value="traditional">Traditional African Religion</option>
+                                    <option value="other">Other</option>
+                                    <option value="none">Prefer not to say</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Religious Importance</label>
+                            <select class="form-select">
+                                <option value="">How important is religion in your life?</option>
+                                <option value="very-important">Very Important</option>
+                                <option value="somewhat-important">Somewhat Important</option>
+                                <option value="neutral">Neutral</option>
+                                <option value="not-important">Not Important</option>
+                            </select>
+                        </div>
+
+                        <div class="pattern-divider" style="margin: 2rem 0;"></div>
+
+                        <h2 class="mb-lg">About You</h2>
+
+                        <div class="form-group">
+                            <label class="form-label">Profession *</label>
+                            <input type="text" class="form-input" placeholder="e.g., Software Engineer, Doctor, Teacher" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Education Level *</label>
+                            <select class="form-select" required>
+                                <option value="">Select your education level</option>
+                                <option value="high-school">High School</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="bachelor">Bachelor's Degree</option>
+                                <option value="master">Master's Degree</option>
+                                <option value="phd">PhD</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Tell us about yourself *</label>
+                            <textarea class="form-textarea" placeholder="Share your story, your passions, what makes you unique, and what you're looking for in a relationship..." required></textarea>
+                            <small style="color: var(--charcoal-light);">Minimum 150 characters</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">What are you looking for? *</label>
+                            <select class="form-select" required>
+                                <option value="">Select what you're looking for</option>
+                                <option value="serious-relationship">Serious relationship leading to marriage</option>
+                                <option value="long-term">Long-term relationship</option>
+                                <option value="dating">Dating with potential for commitment</option>
+                                <option value="friendship">Friendship that could develop into more</option>
+                            </select>
+                        </div>
+
+                        <div class="pattern-divider" style="margin: 2rem 0;"></div>
+
+                        <h2 class="mb-lg">Preferences & Deal-Breakers</h2>
+
+                        <div class="form-group">
+                            <label class="form-label">Preferred Age Range</label>
+                            <div class="flex gap-md">
+                                <input type="number" class="form-input" placeholder="Min age" min="18" max="100">
+                                <input type="number" class="form-input" placeholder="Max age" min="18" max="100">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Preferred Location</label>
+                            <select class="form-select">
+                                <option value="">Select your preference</option>
+                                <option value="same-city">Same city only</option>
+                                <option value="nearby-cities">Nearby cities</option>
+                                <option value="any-nigeria">Anywhere in Nigeria</option>
+                                <option value="open-to-diaspora">Open to diaspora</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Important Values (Select up to 5)</label>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--spacing-sm);">
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="family"> Family
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="career"> Career/Ambition
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="faith"> Faith/Religion
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="education"> Education
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="honesty"> Honesty/Integrity
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="kindness"> Kindness/Compassion
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="communication"> Communication
+                                </label>
+                                <label style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <input type="checkbox" name="values" value="growth"> Personal Growth
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Deal-Breakers</label>
+                            <textarea class="form-textarea" placeholder="What are absolute deal-breakers for you in a relationship? (e.g., smoking, specific habits, lifestyle choices)"></textarea>
+                        </div>
+
+                        <div class="pattern-divider" style="margin: 2rem 0;"></div>
+
+                        <h2 class="mb-lg">Profile Photos</h2>
+                        <p class="mb-md">Upload at least 2 photos. Primary photo must show your face clearly.</p>
+
+                        <div style="border: 2px dashed var(--gray-light); border-radius: var(--radius-lg); padding: var(--spacing-xl); text-align: center; margin-bottom: var(--spacing-lg);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="var(--charcoal-light)" style="margin-bottom: var(--spacing-md);">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                            <p class="mb-md">Drag and drop photos here or click to upload</p>
+                            <button type="button" class="btn btn-outline">Choose Photos</button>
+                        </div>
+
+                        <div class="flex gap-md" style="justify-content: space-between; margin-top: var(--spacing-xl);">
+                            <a href="index.html" class="btn btn-outline">Cancel</a>
+                            <button type="submit" class="btn btn-primary btn-large">Continue to Step 2</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="padding: var(--spacing-xl) 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kìndè Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form validation and submission
+        document.getElementById('profileForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            
+            // Basic validation
+            const aboutText = this.querySelector('textarea').value;
+            if (aboutText.length < 150) {
+                alert('Please provide at least 150 characters for your bio.');
+                return;
+            }
+            
+            // Check values selected
+            const values = Array.from(document.querySelectorAll('input[name="values"]:checked'));
+            if (values.length > 5) {
+                alert('Please select maximum 5 important values.');
+                return;
+            }
+            
+            // Show success message
+            alert('Profile information saved successfully! Proceeding to photo verification...');
+            
+            // In a real app, this would submit to a server
+            // For demo, we'll redirect to matches page
+            window.location.href = 'matches.html';
+        });
+
+        // Add visual feedback for file upload area
+        const uploadArea = document.querySelector('[style*="dashed"]');
+        if (uploadArea) {
+            uploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = 'var(--forest-green)';
+                uploadArea.style.backgroundColor = 'var(--cream)';
+            });
+
+            uploadArea.addEventListener('dragleave', () => {
+                uploadArea.style.borderColor = 'var(--gray-light)';
+                uploadArea.style.backgroundColor = 'transparent';
+            });
+
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.style.borderColor = 'var(--gray-light)';
+                uploadArea.style.backgroundColor = 'transparent';
+                // Handle file drop
+                const files = e.dataTransfer.files;
+                console.log('Files dropped:', files);
+            });
+        }
+    </script>
+</body>
+</html>

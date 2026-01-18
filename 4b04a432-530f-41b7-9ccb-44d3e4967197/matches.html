@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your matches dashboard on Kìndè Connect">
+    <title>My Matches | Kìndè Connect</title>
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">Kìndè<span>Connect</span></a>
+            <div class="nav-links">
+                <a href="profile.html" class="nav-link">My Profile</a>
+                <a href="matches.html" class="nav-link active">My Matches</a>
+                <a href="messages.html" class="nav-link">Messages</a>
+                <a href="#" class="nav-link">Settings</a>
+                <a href="#" class="btn btn-primary">Upgrade to Premium</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="section" style="background-color: var(--cream);">
+        <div class="container">
+            <!-- Dashboard Header -->
+            <div class="flex-between mb-xl">
+                <div>
+                    <h1>Your Daily Matches</h1>
+                    <p>Based on your preferences and compatibility analysis</p>
+                </div>
+                <div class="flex gap-md">
+                    <button class="btn btn-outline">Filter Matches</button>
+                    <button class="btn btn-secondary">Refresh Matches</button>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-4 mb-xl" style="grid-template-columns: repeat(4, 1fr); gap: var(--spacing-lg);">
+                <div class="card card-compact">
+                    <div style="font-size: 2rem; font-weight: 600; color: var(--forest-green);">3</div>
+                    <div style="color: var(--charcoal-light); font-size: 0.875rem;">New Matches Today</div>
+                </div>
+                <div class="card card-compact">
+                    <div style="font-size: 2rem; font-weight: 600; color: var(--terracotta);">12</div>
+                    <div style="color: var(--charcoal-light); font-size: 0.875rem;">Active Conversations</div>
+                </div>
+                <div class="card card-compact">
+                    <div style="font-size: 2rem; font-weight: 600; color: var(--gold);">89%</div>
+                    <div style="color: var(--charcoal-light); font-size: 0.875rem;">Profile Completion</div>
+                </div>
+                <div class="card card-compact">
+                    <div style="font-size: 2rem; font-weight: 600; color: var(--forest-green);">156</div>
+                    <div style="color: var(--charcoal-light); font-size: 0.875rem;">Total Profile Views</div>
+                </div>
+            </div>
+
+            <!-- Today's Matches -->
+            <div class="mb-xl">
+                <h2 class="mb-lg">Today's Curated Matches</h2>
+                <div class="grid grid-3">
+                    <!-- Match Card 1 -->
+                    <div class="match-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=300&fit=crop" alt="Ngozi" class="match-image">
+                            <div class="verification-badge verified-badge" style="position: absolute; top: 10px; right: 10px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                                Verified
+                            </div>
+                        </div>
+                        <div class="match-content">
+                            <h3 class="match-name">Ngozi, 28</h3>
+                            <p class="match-location">Lagos, Nigeria • Pharmacist</p>
+                            
+                            <div class="match-compatibility">
+                                <span class="compatibility-score">92% Match</span>
+                                <div class="compatibility-bar">
+                                    <div class="compatibility-bar-fill" style="width: 92%;"></div>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-xs); margin-bottom: var(--spacing-md);">
+                                <span class="verification-badge">Igbo</span>
+                                <span class="verification-badge">Christian</span>
+                                <span class="verification-badge">Family-oriented</span>
+                            </div>
+
+                            <p style="font-size: 0.875rem; color: var(--charcoal-light); margin-bottom: var(--spacing-md);">Passionate about healthcare and helping others. Love reading, cooking Nigerian dishes, and spending time with family.</p>
+
+                            <div class="flex gap-sm">
+                                <button class="btn btn-primary" style="flex: 1;">Send Message</button>
+                                <button class="btn btn-outline">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Match Card 2 -->
+                    <div class="match-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Chinedu" class="match-image">
+                            <div class="verification-badge verified-badge" style="position: absolute; top: 10px; right: 10px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                                Verified
+                            </div>
+                        </div>
+                        <div class="match-content">
+                            <h3 class="match-name">Chinedu, 32</h3>
+                            <p class="match-location">Abuja, Nigeria • Software Engineer</p>
+                            
+                            <div class="match-compatibility">
+                                <span class="compatibility-score">88% Match</span>
+                                <div class="compatibility-bar">
+                                    <div class="compatibility-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-xs); margin-bottom: var(--spacing-md);">
+                                <span class="verification-badge">Igbo</span>
+                                <span class="verification-badge">Christian</span>
+                                <span class="verification-badge">Career-focused</span>
+                            </div>
+
+                            <p style="font-size: 0.875rem; color: var(--charcoal-light); margin-bottom: var(--spacing-md);">Tech enthusiast who loves building solutions. Enjoy hiking, photography, and exploring Nigerian culture.</p>
+
+                            <div class="flex gap-sm">
+                                <button class="btn btn-primary" style="flex: 1;">Send Message</button>
+                                <button class="btn btn-outline">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Match Card 3 -->
+                    <div class="match-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=300&fit=crop" alt="Fatima" class="match-image">
+                            <div class="verification-badge verified-badge" style="position: absolute; top: 10px; right: 10px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                                Verified
+                            </div>
+                        </div>
+                        <div class="match-content">
+                            <h3 class="match-name">Fatima, 26</h3>
+                            <p class="match-location">Kano, Nigeria • Architect</p>
+                            
+                            <div class="match-compatibility">
+                                <span class="compatibility-score">85% Match</span>
+                                <div class="compatibility-bar">
+                                    <div class="compatibility-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+
+                            <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-xs); margin-bottom: var(--spacing-md);">
+                                <span class="verification-badge">Hausa-Fulani</span>
+                                <span class="verification-badge">Muslim</span>
+                                <span class="verification-badge">Creative</span>
+                            </div>
+
+                            <p style="font-size: 0.875rem; color: var(--charcoal-light); margin-bottom: var(--spacing-md);">Passionate about sustainable architecture. Love traveling, learning languages, and traditional Nigerian arts.</p>
+
+                            <div class="flex gap-sm">
+                                <button class="btn btn-primary" style="flex: 1;">Send Message</button>
+                                <button class="btn btn-outline">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Conversations -->
+            <div class="mb-xl">
+                <h2 class="mb-lg">Recent Conversations</h2>
+                <div class="card">
+                    <div style="border-bottom: 1px solid var(--gray-light);">
+                        <div class="flex-between" style="padding: var(--spacing-lg); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='transparent'">
+                            <div class="flex gap-md">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="Emeka" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                <div>
+                                    <h4 style="margin-bottom: var(--spacing-xs);">Emeka, 30</h4>
+                                    <p style="margin: 0; font-size: 0.875rem; color: var(--charcoal-light);">That sounds wonderful! I'd love to try that restaurant...</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div style="font-size: 0.75rem; color: var(--charcoal-light);">2 hours ago</div>
+                                <div class="verification-badge" style="margin-top: var(--spacing-xs);">Online</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="border-bottom: 1px solid var(--gray-light);">
+                        <div class="flex-between" style="padding: var(--spacing-lg); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='transparent'">
+                            <div class="flex gap-md">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Adaeze" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                <div>
+                                    <h4 style="margin-bottom: var(--spacing-xs);">Adaeze, 27</h4>
+                                    <p style="margin: 0; font-size: 0.875rem; color: var(--charcoal-light);">I really enjoyed learning about your work...</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div style="font-size: 0.75rem; color: var(--charcoal-light);">Yesterday</div>
+                                <div class="verification-badge" style="margin-top: var(--spacing-xs); background: var(--cream-dark);">2 days ago</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="border-bottom: 1px solid var(--gray-light);">
+                        <div class="flex-between" style="padding: var(--spacing-lg); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='transparent'">
+                            <div class="flex gap-md">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop" alt="Tunde" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                <div>
+                                    <h4 style="margin-bottom: var(--spacing-xs);">Tunde, 33</h4>
+                                    <p style="margin: 0; font-size: 0.875rem; color: var(--charcoal-light);">Thanks for sharing that! I completely agree...</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div style="font-size: 0.75rem; color: var(--charcoal-light);">2 days ago</div>
+                                <div class="verification-badge" style="margin-top: var(--spacing-xs); background: var(--cream-dark);">1 week ago</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex-between" style="padding: var(--spacing-lg); cursor: pointer; transition: background var(--transition-fast);" onmouseover="this.style.background='var(--cream)'" onmouseout="this.style.background='transparent'">
+                            <div class="flex gap-md">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=60&h=60&fit=crop" alt="Amina" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                <div>
+                                    <h4 style="margin-bottom: var(--spacing-xs);">Amina, 29</h4>
+                                    <p style="margin: 0; font-size: 0.875rem; color: var(--charcoal-light);">Looking forward to our conversation tomorrow!</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div style="font-size: 0.75rem; color: var(--charcoal-light);">3 days ago</div>
+                                <div class="verification-badge" style="margin-top: var(--spacing-xs); background: var(--cream-dark);">4 days ago</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Compatibility Insights -->
+            <div>
+                <h2 class="mb-lg">Your Compatibility Insights</h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <h3 class="mb-md">Cultural Alignment</h3>
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <div class="flex-between mb-sm">
+                                <span>Ethnicity Preferences</span>
+                                <span style="color: var(--forest-green); font-weight: 600;">95%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <div class="flex-between mb-sm">
+                                <span>Religious Alignment</span>
+                                <span style="color: var(--forest-green); font-weight: 600;">88%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 88%;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex-between mb-sm">
+                                <span>Family Values</span>
+                                <span style="color: var(--forest-green); font-weight: 600;">92%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="mb-md">Values & Lifestyle</h3>
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <div class="flex-between mb-sm">
+                                <span>Life Goals</span>
+                                <span style="color: var(--terracotta); font-weight: 600;">90%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <div class="flex-between mb-sm">
+                                <span>Career Ambitions</span>
+                                <span style="color: var(--terracotta); font-weight: 600;">85%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex-between mb-sm">
+                                <span>Communication Style</span>
+                                <span style="color: var(--terracotta); font-weight: 600;">87%</span>
+                            </div>
+                            <div class="compatibility-bar">
+                                <div class="compatibility-bar-fill" style="width: 87%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="padding: var(--spacing-xl) 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kìndè Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add click handlers for match cards
+        document.querySelectorAll('.match-card .btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const card = this.closest('.match-card');
+                const name = card.querySelector('.match-name').textContent;
+                
+                if (this.textContent.includes('Send Message')) {
+                    alert(`Opening conversation with ${name}...`);
+                    // In a real app, this would navigate to messages page
+                } else if (this.textContent.includes('View Profile')) {
+                    alert(`Viewing full profile for ${name}...`);
+                    // In a real app, this would navigate to profile page
+                }
+            });
+        });
+
+        // Add click handlers for conversation items
+        document.querySelectorAll('.card .flex-between').forEach(item => {
+            item.addEventListener('click', function() {
+                const name = this.querySelector('h4').textContent;
+                alert(`Opening conversation with ${name}...`);
+                // In a real app, this would navigate to messages page
+            });
+        });
+
+        // Smooth scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.match-card, .card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
